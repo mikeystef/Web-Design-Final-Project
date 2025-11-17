@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dice Game</title>
+    <script>
+        function playDiceGame() {
+            
+            function rollDice() {
+                return Math.floor(Math.random() * 6) + 1;
+            }
+
+            
+            var dice1 = rollDice();
+            var dice2 = rollDice();
+
+            
+            var sum = dice1 + dice2;
+
+            
+            var result;
+            if (sum <= 4) {
+                result = "You lose.";
+            } else if (sum >= 10) {
+                result = "You win!";
+            } else {
+                result = "It's a tie.";
+            }
+
+            
+            var resultMessage = "Dice 1: " + dice1 + "<br>";
+            resultMessage += "Dice 2: " + dice2 + "<br>";
+            resultMessage += "Sum of both dice: " + sum + "<br>";
+            resultMessage += result;
+
+            
+            document.getElementById("diceResult").innerHTML = resultMessage;
+        }
+    </script>
+</head>
+<body>
+    <h1>Dice Game</h1>
+    <button onclick="playDiceGame()">Roll Dice</button>
+    <p id="diceResult"></p>
+</body>
+</html>

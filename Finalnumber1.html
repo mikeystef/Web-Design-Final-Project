@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Odd Number Product Calculator</title>
+    <script>
+        function calculateProduct() {
+            let product = 1;
+
+          
+            for (let i = 3; i <= 11; i += 2) {
+                product *= i;
+            }
+
+           
+            document.getElementById('result').textContent = 'The product of the odd numbers from 2 to 11 is: ' + product;
+        }
+
+        
+        window.onload = calculateProduct;
+    </script>
+</head>
+<body>
+    <h1>Odd Number Product Calculator</h1>
+    <p id="result"></p>
+</body>
+</html>
